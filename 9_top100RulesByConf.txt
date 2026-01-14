@@ -1,0 +1,100 @@
+Organic Fuji Apple -> Banana, Support: 0.0092, Confidence: 0.3666, Lift: 2.5741
+Organic Navel Orange -> Bag of Organic Bananas, Support: 0.0055, Confidence: 0.364, Lift: 3.0732
+Organic Kiwi -> Bag of Organic Bananas, Support: 0.005, Confidence: 0.3555, Lift: 3.0008
+Honeycrisp Apple -> Banana, Support: 0.0092, Confidence: 0.3416, Lift: 2.3984
+Organic Large Extra Fancy Fuji Apple -> Bag of Organic Bananas, Support: 0.0076, Confidence: 0.3396, Lift: 2.8669
+Organic Hass Avocado -> Bag of Organic Bananas, Support: 0.0184, Confidence: 0.3303, Lift: 2.788
+Organic Raspberries -> Bag of Organic Bananas, Support: 0.0135, Confidence: 0.3192, Lift: 2.6946
+Broccoli Crown -> Banana, Support: 0.007, Confidence: 0.3169, Lift: 2.2249
+Apple Honeycrisp Organic -> Bag of Organic Bananas, Support: 0.0053, Confidence: 0.309, Lift: 2.6083
+Cucumber Kirby -> Banana, Support: 0.0056, Confidence: 0.3084, Lift: 2.1656
+Organic Lemon -> Bag of Organic Bananas, Support: 0.0081, Confidence: 0.3047, Lift: 2.5724
+Organic Raspberries -> Organic Strawberries, Support: 0.0129, Confidence: 0.303, Lift: 3.6207
+Blueberries -> Banana, Support: 0.0052, Confidence: 0.3001, Lift: 2.1073
+Organic Avocado -> Banana, Support: 0.0171, Confidence: 0.2977, Lift: 2.0903
+Strawberries -> Banana, Support: 0.0144, Confidence: 0.2942, Lift: 2.0658
+Seedless Red Grapes -> Banana, Support: 0.009, Confidence: 0.2898, Lift: 2.0346
+Organic Cilantro -> Limes, Support: 0.0078, Confidence: 0.2872, Lift: 6.2332
+Yellow Onions -> Banana, Support: 0.0081, Confidence: 0.2871, Lift: 2.016
+Red Peppers -> Banana, Support: 0.0063, Confidence: 0.2854, Lift: 2.004
+Organic Strawberries -> Bag of Organic Bananas, Support: 0.0236, Confidence: 0.2824, Lift: 2.3841
+Organic Gala Apples -> Bag of Organic Bananas, Support: 0.006, Confidence: 0.2823, Lift: 2.3836
+Small Hass Avocado -> Banana, Support: 0.0066, Confidence: 0.2792, Lift: 1.9605
+Organic Cucumber -> Bag of Organic Bananas, Support: 0.0097, Confidence: 0.2719, Lift: 2.295
+Large Lemon -> Banana, Support: 0.0164, Confidence: 0.2645, Lift: 1.8572
+Limes -> Large Lemon, Support: 0.0121, Confidence: 0.2624, Lift: 4.2382
+Organic Blueberries -> Organic Strawberries, Support: 0.0098, Confidence: 0.258, Lift: 3.0833
+Organic Blackberries -> Banana, Support: 0.0054, Confidence: 0.2464, Lift: 1.73
+Organic Gala Apples -> Banana, Support: 0.0051, Confidence: 0.237, Lift: 1.6641
+Original Hummus -> Banana, Support: 0.0052, Confidence: 0.2353, Lift: 1.6522
+Organic Yellow Onion -> Bag of Organic Bananas, Support: 0.0075, Confidence: 0.2333, Lift: 1.9692
+Organic Grape Tomatoes -> Banana, Support: 0.0068, Confidence: 0.232, Lift: 1.6291
+Organic Blackberries -> Organic Strawberries, Support: 0.005, Confidence: 0.2315, Lift: 2.7658
+Organic Lemon -> Organic Hass Avocado, Support: 0.0061, Confidence: 0.2303, Lift: 4.1307
+Organic Baby Carrots -> Bag of Organic Bananas, Support: 0.0063, Confidence: 0.2294, Lift: 1.9366
+Organic Blueberries -> Bag of Organic Bananas, Support: 0.0087, Confidence: 0.2291, Lift: 1.9343
+Organic Zucchini -> Bag of Organic Bananas, Support: 0.0079, Confidence: 0.2281, Lift: 1.9255
+Organic Whole Milk -> Bag of Organic Bananas, Support: 0.0086, Confidence: 0.2275, Lift: 1.9206
+Organic Large Extra Fancy Fuji Apple -> Organic Strawberries, Support: 0.005, Confidence: 0.2264, Lift: 2.7051
+Organic Baby Spinach -> Bag of Organic Bananas, Support: 0.0168, Confidence: 0.2259, Lift: 1.9069
+Organic Grape Tomatoes -> Organic Baby Spinach, Support: 0.0066, Confidence: 0.2236, Lift: 3.002
+Organic Cucumber -> Organic Strawberries, Support: 0.0078, Confidence: 0.22, Lift: 2.6286
+Organic Garlic -> Bag of Organic Bananas, Support: 0.0068, Confidence: 0.2195, Lift: 1.8534
+Limes -> Banana, Support: 0.0101, Confidence: 0.2194, Lift: 1.5405
+Organic Whole Milk -> Banana, Support: 0.0082, Confidence: 0.2174, Lift: 1.5268
+Organic Grape Tomatoes -> Bag of Organic Bananas, Support: 0.0063, Confidence: 0.2135, Lift: 1.8027
+Organic Baby Carrots -> Banana, Support: 0.0058, Confidence: 0.2113, Lift: 1.4839
+Organic Hass Avocado -> Organic Strawberries, Support: 0.0118, Confidence: 0.2108, Lift: 2.5191
+Organic Red Onion -> Bag of Organic Bananas, Support: 0.0061, Confidence: 0.2106, Lift: 1.7781
+Organic Garlic -> Organic Yellow Onion, Support: 0.0064, Confidence: 0.2069, Lift: 6.4034
+Organic Zucchini -> Organic Baby Spinach, Support: 0.0072, Confidence: 0.2067, Lift: 2.7746
+Organic Baby Spinach -> Banana, Support: 0.0154, Confidence: 0.2062, Lift: 1.4478
+Organic Cilantro -> Bag of Organic Bananas, Support: 0.0055, Confidence: 0.2037, Lift: 1.7193
+Organic Zucchini -> Banana, Support: 0.007, Confidence: 0.2031, Lift: 1.4259
+Organic Strawberries -> Banana, Support: 0.0168, Confidence: 0.2011, Lift: 1.4123
+Asparagus -> Banana, Support: 0.0059, Confidence: 0.2008, Lift: 1.4102
+Organic Cucumber -> Organic Baby Spinach, Support: 0.0072, Confidence: 0.2007, Lift: 2.6953
+Raspberries -> Strawberries, Support: 0.005, Confidence: 0.1998, Lift: 4.0709
+Bag of Organic Bananas -> Organic Strawberries, Support: 0.0236, Confidence: 0.1995, Lift: 2.3841
+Sparkling Water Grapefruit -> Banana, Support: 0.0051, Confidence: 0.198, Lift: 1.3903
+Yellow Onions -> Large Lemon, Support: 0.0056, Confidence: 0.1974, Lift: 3.1877
+Organic Yellow Onion -> Organic Garlic, Support: 0.0064, Confidence: 0.1973, Lift: 6.4034
+Organic Baby Carrots -> Organic Strawberries, Support: 0.0054, Confidence: 0.1971, Lift: 2.3548
+Organic Whole Milk -> Organic Strawberries, Support: 0.0075, Confidence: 0.1968, Lift: 2.3518
+Organic Lemon -> Organic Strawberries, Support: 0.0052, Confidence: 0.1967, Lift: 2.3504
+Organic Garlic -> Organic Baby Spinach, Support: 0.006, Confidence: 0.1954, Lift: 2.6238
+Large Lemon -> Limes, Support: 0.0121, Confidence: 0.1953, Lift: 4.2382
+Organic Red Onion -> Organic Baby Spinach, Support: 0.0057, Confidence: 0.1949, Lift: 2.6165
+Organic Grape Tomatoes -> Organic Strawberries, Support: 0.0057, Confidence: 0.1938, Lift: 2.3153
+Seedless Red Grapes -> Bag of Organic Bananas, Support: 0.006, Confidence: 0.1926, Lift: 1.6255
+Asparagus -> Bag of Organic Bananas, Support: 0.0056, Confidence: 0.1908, Lift: 1.611
+Organic Avocado -> Organic Baby Spinach, Support: 0.0109, Confidence: 0.1904, Lift: 2.5567
+Organic Cilantro -> Organic Baby Spinach, Support: 0.0051, Confidence: 0.1885, Lift: 2.531
+Organic Blueberries -> Banana, Support: 0.0071, Confidence: 0.1884, Lift: 1.3227
+Seedless Red Grapes -> Organic Strawberries, Support: 0.0058, Confidence: 0.1879, Lift: 2.2456
+Organic Garlic -> Large Lemon, Support: 0.0057, Confidence: 0.184, Lift: 2.9716
+Organic Raspberries -> Organic Hass Avocado, Support: 0.0078, Confidence: 0.1829, Lift: 3.2808
+Asparagus -> Large Lemon, Support: 0.0054, Confidence: 0.1828, Lift: 2.9518
+Organic Cucumber -> Organic Hass Avocado, Support: 0.0065, Confidence: 0.1823, Lift: 3.2694
+Organic Avocado -> Large Lemon, Support: 0.0104, Confidence: 0.1819, Lift: 2.9385
+Organic Cucumber -> Banana, Support: 0.0065, Confidence: 0.1818, Lift: 1.2763
+Organic Grape Tomatoes -> Organic Avocado, Support: 0.0052, Confidence: 0.1782, Lift: 3.1112
+Organic Red Onion -> Large Lemon, Support: 0.0051, Confidence: 0.1768, Lift: 2.8561
+Asparagus -> Organic Baby Spinach, Support: 0.0051, Confidence: 0.174, Lift: 2.3367
+Organic Red Onion -> Limes, Support: 0.005, Confidence: 0.1739, Lift: 3.7742
+Limes -> Organic Avocado, Support: 0.008, Confidence: 0.1739, Lift: 3.0358
+Organic Hass Avocado -> Organic Baby Spinach, Support: 0.0096, Confidence: 0.1719, Lift: 2.3077
+Organic Yellow Onion -> Organic Baby Spinach, Support: 0.0055, Confidence: 0.1716, Lift: 2.3044
+Organic Baby Spinach -> Organic Strawberries, Support: 0.0127, Confidence: 0.171, Lift: 2.0434
+Organic Yellow Onion -> Organic Hass Avocado, Support: 0.0055, Confidence: 0.1705, Lift: 3.0569
+Limes -> Organic Cilantro, Support: 0.0078, Confidence: 0.1685, Lift: 6.2332
+Large Lemon -> Organic Avocado, Support: 0.0104, Confidence: 0.1683, Lift: 2.9385
+Organic Garlic -> Banana, Support: 0.0052, Confidence: 0.1673, Lift: 1.1746
+Organic Zucchini -> Organic Strawberries, Support: 0.0057, Confidence: 0.1654, Lift: 1.9766
+Organic Zucchini -> Large Lemon, Support: 0.0056, Confidence: 0.163, Lift: 2.632
+Organic Raspberries -> Banana, Support: 0.0069, Confidence: 0.1627, Lift: 1.1427
+Organic Yellow Onion -> Organic Strawberries, Support: 0.0051, Confidence: 0.1584, Lift: 1.8922
+Organic Yellow Onion -> Banana, Support: 0.0051, Confidence: 0.1572, Lift: 1.1037
+Limes -> Bag of Organic Bananas, Support: 0.0072, Confidence: 0.1565, Lift: 1.3215
+Limes -> Organic Baby Spinach, Support: 0.0072, Confidence: 0.1559, Lift: 2.0934
+Bag of Organic Bananas -> Organic Hass Avocado, Support: 0.0184, Confidence: 0.1555, Lift: 2.788
